@@ -13,7 +13,7 @@ export const PAGES = [
   { route: '/blog/', file: 'blog/index.html', name: 'Blog' },
 ];
 
-export const NAV_LINKS = ['/', '/aqone/', '/devguild/', '/#builds', '/#how-i-build', '/credentials/', '/blog/', '/#contact'];
+export const NAV_LINKS = ['/#builds', '/credentials/', '/blog/'];
 
 export function readPage(page) {
   return fs.readFileSync(path.join(projectRoot, page.file), 'utf-8');

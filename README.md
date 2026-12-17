@@ -4,7 +4,7 @@ Static, multi-page portfolio documenting two flagship efforts: AqOne and the ASU
 
 - **Live:** https://lenardangeloolajay.onrender.com/
 - **Stack:** Semantic HTML, CSS, Vite (build only). No runtime JavaScript, no tracking, system fonts.
-- **Design:** Guild colorway with a neo-brutalist treatment; see `docs/product/DESIGN-002.md`.
+- **Design:** Plain portfolio with a portrait-led homepage and compact project entries. See `docs/features/FEAT-004-plain-portfolio.md`.
 
 ---
 
@@ -23,12 +23,12 @@ PREVIEW_URL=http://127.0.0.1:4173 npm test   # tests (needs the preview running)
 ## Project structure
 
 ```text
-├── index.html                  # Home: intro, flagship cards, earlier builds, skills, recognition, contact
+├── index.html                  # Home: intro and portrait, selected work, earlier builds, contact
 ├── aqone/index.html            # AqOne page (public-safe: no technical internals before the patent filing)
 ├── devguild/index.html         # ASU Developers' Guild page
 ├── credentials/index.html      # All certificates, grouped by category
 ├── vite.config.js              # Multi-page build inputs
-├── src/styles.css              # Shared design system (DESIGN-002)
+├── src/styles.css              # Shared site styles
 ├── public/
 │   ├── assets/documents/       # Resume and original certificate PDFs
 │   ├── assets/fonts/           # Outfit and Alfa Slab One (SIL OFL, licenses included)

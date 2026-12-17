@@ -80,3 +80,95 @@ th, td {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.home {
+  max-width: 54rem;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+  text-align: left;
+}
+
+.home a {
+  color: #195744;
+}
+
+.home .site-header {
+  padding-block: 0.5rem 1rem;
+  border-bottom: 1px solid #d8dedb;
+}
+
+.home .site-header__inner, .intro-links, .home .contact__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 0.5rem 1rem;
+}
+
+.home .site-header__inner {
+  justify-content: space-between;
+}
+
+.home .site-nav ul, .intro-links {
+  margin: 0;
+  list-style: none;
+}
+
+.home-intro, .selected-work {
+  display: grid;
+  gap: 1.25rem 2.5rem;
+}
+
+.home-intro {
+  align-items: center;
+  padding-block-start: clamp(1.75rem, 5vw, 3.75rem);
+}
+
+.home h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: -0.035em;
+}
+
+.intro-links li + li {
+  margin: 0;
+}
+
+.home-portrait {
+  display: block;
+  width: clamp(8rem, 22vw, 11rem);
+  border-radius: 0.5rem;
+}
+
+.home main > section {
+  margin-block: clamp(1.75rem, 5vw, 3rem);
+}
+
+.home article {
+  margin: 0;
+  padding-block: 0.75rem;
+  border-top: 1px solid #d8dedb;
+}
+
+.home article h3, .home article p {
+  margin: 0;
+}
+
+.home article p {
+  margin-block-start: 0.35rem;
+}
+
+@media (min-width: 42rem) {
+  .home-intro {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .selected-work {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .earlier-builds article {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+}

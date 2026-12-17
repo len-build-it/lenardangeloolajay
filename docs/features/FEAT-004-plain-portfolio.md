@@ -1,13 +1,13 @@
 # FEAT-004 - Plain portfolio with evidence
 
 Created: 2026-12-17T11:32:05+08:00
-Updated: 2026-12-17T11:34:00+08:00
-Revision: 3
-Status: Revision 3 approved by Len on 2026-12-17: ?Alright you can proceed and make the changes. Make sure to commit whatever youve done and push it to github.?
+Updated: 2026-12-17T12:21:00+08:00
+Revision: 4
+Status: Len authorized the three-part homepage and navigation proposal on 2026-12-17 with “Go make the changes”.
 
 ## Scope
 
-Apply the same plain layout to Home, AqOne, ASU Developers' Guild, Credentials, and the new Blog section.
+Apply a plain layout to Home, AqOne, ASU Developers' Guild, Credentials, and Blog, with a dedicated introduction and work layout on Home.
 Keep the existing static HTML pages, shared stylesheet, Vite build, public routes, and contact and resume links.
 Use static HTML for the blog index and individual posts.
 Retain the AqOne disclosure limits and naming rules from FEAT-002 and FEAT-003.
@@ -19,11 +19,12 @@ Use the short introduction, compact text navigation, and brief project entries o
 Start with Len's name and one sentence about his studies, followed by his main links.
 Give AqOne and the Guild a short entry each with Len's role, current status, and a link to the existing project page.
 Use a short list for earlier projects and link to Credentials for the full record.
-Keep the centered layout in REQ-001 and use Len's existing pages and content for the site structure.
+Use Len's existing pages and content for the site structure.
 
 ## Requirements
 
 - REQ-001. Use one centered column with centered text, a white background, dark text, system fonts, and underlined links.
+  On Home, use a wider column with left-aligned text and the responsive groups in REQ-007.
   Stack sections in normal page flow and allow the navigation to wrap.
   Remove decorative backgrounds, card effects, badges, and custom font loads.
   A reader can use every page at 320 px and 1440 px without horizontal scrolling or JavaScript.
@@ -50,6 +51,14 @@ Keep the centered layout in REQ-001 and use Len's existing pages and content for
   If there are no posts, show “No posts yet.”
   Publish only writing Len supplies or approves.
   Keep the direct style for the portfolio and allow Len's own voice in blog posts.
+- REQ-007. Use [Micah Carroll's homepage](https://micahcarroll.github.io/) as a layout reference for Home.
+  Put the name, short bio, and links to Résumé, GitHub, LinkedIn, and Email beside the existing portrait on desktop and stack them on phones.
+  Show AqOne and the ASU Developers' Guild side by side on desktop and stack them on phones.
+  Keep each featured project's role, status, and notes link visible together.
+  Show Project Tabang and Warang as separate compact rows underneath.
+- REQ-008. Use Work, Credentials, and Blog as the primary navigation on the five pages, and link the site name to Home.
+  Work targets the existing `/#builds` anchor, where visitors can reach both project pages.
+  Preserve the existing `/#how-i-build` and `/#contact` targets for incoming links.
 
 ## Sample home copy
 
@@ -76,9 +85,15 @@ Use an organizer's result or certificate for any award shown next to it.
 
 Place the relevant repository link below each description.
 
-## Proposed implementation plan
+## Revision 3 implementation plan
 
 Make one reviewed phase across the existing pages, the blog index, the shared stylesheet, and the Vite page entries.
 Map claims to existing public evidence before rewriting the HTML.
 Update automated checks tied to the retired copy or styling and preserve route, accessibility, metadata, and privacy coverage.
 Run the production build and test suite, inspect every page at phone and desktop widths, and record the results in the handoff before committing.
+
+## Revision 4 implementation plan
+
+Implement REQ-007 and REQ-008 and the Home exception to REQ-001 in one phase using the existing static pages and shared stylesheet.
+Update the shared navigation assertions, build the site, and run the full suite against production preview.
+Verify the shared navigation and horizontal fit at 320 px and 1440 px, capture Home at both widths, and record the evidence in the handoff before committing.

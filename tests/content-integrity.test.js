@@ -39,11 +39,13 @@ for (const page of PAGES) {
     assert.match(html, /<a href="#main" class="skip-link">/, 'Skip link required');
     assert.match(html, /<main id="main">/, 'Main landmark target required');
     assert.equal((html.match(/<h1\b/g) || []).length, 1, 'Exactly one H1');
-    for (const href of NAV_LINKS) {
-      assert.ok(html.includes(`<a href="${href}"`), `Header must link to ${href}`);
-    }
-    const current = [...html.matchAll(/<a href="([^"]+)" aria-current="page">/g)].map((m) => m[1]);
-    assert.deepEqual(current, [page.route], 'Exactly one aria-current link, pointing at this page');
+    const header = html.match(/<header class="site-header">([\s\S]*?)<\/header>/)[1];
+    const nav = header.match(/<nav class="site-nav"[^>]*>([\s\S]*?)<\/nav>/)[1];
+    assert.deepEqual([...nav.matchAll(/href="([^"]+)"/g)].map((m) => m[1]), NAV_LINKS);
+    assert.match(header, /<a href="\/"[^>]*class="brand"/, 'Site name links home');
+    const current = [...header.matchAll(/<a href="([^"]+)" aria-current="page"/g)].map((m) => m[1]);
+    const hasCurrentLink = page.route === '/' || NAV_LINKS.includes(page.route);
+    assert.deepEqual(current, hasCurrentLink ? [page.route] : [], 'Mark the current page when it has a header link');
   });
 
   test(`${page.name} page loads nothing from third parties`, () => {
@@ -63,7 +65,7 @@ test('Titles and descriptions are unique across pages', () => {
   assert.equal(new Set(descriptions).size, PAGES.length, 'Descriptions must be unique');
 });
 
-test('Home page anchors used by the header exist', () => {
+test('Home page keeps its public anchors', () => {
   const html = readPage(PAGES[0]);
   for (const id of ['builds', 'how-i-build', 'contact']) {
     assert.match(html, new RegExp(`id="${id}"`), `Home must contain #${id}`);

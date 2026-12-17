@@ -1,9 +1,28 @@
 # Current handoff - Plain portfolio with evidence (FEAT-004)
 
-Updated: 2026-12-17T11:43:00+08:00
+Updated: 2026-12-17T12:24:40+08:00
+
+## Current work - Homepage layout and navigation
+
+Len approved the three-part homepage and navigation proposal with “Go make the changes” on 2026-12-17.
+[FEAT-004 revision 4](docs/features/FEAT-004-plain-portfolio.md) records that approved scope and its single implementation phase.
+Home places the portrait next to the bio on desktop, with direct contact links, two featured projects, and compact earlier-build entries.
+The shared navigation links to Work, Credentials, and Blog.
+
+- `npm.cmd run build` passed with Vite 6.4.3 on 2026-12-17.
+- `npm.cmd test` with `PREVIEW_URL=http://127.0.0.1:4191` passed all 27 checks against the built site.
+- Headless Edge confirmed all five pages fit at 320 px and 1440 px and have the same primary navigation.
+- The homepage portrait loaded at both widths, and Selected work used one column at 320 px and two at 1440 px.
+- The shell rejected the first visual-check command before execution, and the check passed when run from a temporary Node script.
+- Homepage captures are available at [320 px](docs/evidence/screenshots/selected-work-home-320.png) and [1440 px](docs/evidence/screenshots/selected-work-home-1440.png).
+
+Checkpoint: `feat(portfolio): introduce portrait-led homepage and selected work`.
+Revision 4 awaits separate authorization to push and deploy, and production verification follows deployment.
+
+## Previous release - FEAT-004 revision 3
 
 Len approved revision 3 and authorized a commit and push to GitHub on 2026-12-17.
-See [FEAT-004 revision 3](docs/features/FEAT-004-plain-portfolio.md) for the scope, requirements, and single implementation phase.
+See [the deployed revision in Git](https://github.com/len-build-it/lenardangeloolajay/blob/55cc8783892979094780600629b1036db65b7f5f/docs/features/FEAT-004-plain-portfolio.md) for the scope, requirements, and single implementation phase.
 The centered layout, shortened project summaries, evidence links, and static blog index are implemented.
 The blog has no posts because Len has supplied none.
 
@@ -14,11 +33,22 @@ The blog has no posts because Len has supplied none.
 - Headless Edge verified centered text and no horizontal overflow on all five pages at 320 px and 1440 px.
 - The first headless attempts selected an extension tab or captured a cropped window. The successful check selected the portfolio tab and used explicit viewport emulation.
 - The screenshots show the home page at [320 px](docs/evidence/screenshots/plain-home-320.png) and [1440 px](docs/evidence/screenshots/plain-home-1440.png).
-- Independent confirmation of team-reported milestones and a production deployment check are pending.
+- Independent confirmation of team-reported milestones is pending.
 
 Checkpoint: `feat(portfolio): simplify pages and add a static blog`.
-Confirm the checkpoint and push status in Git.
+`git ls-remote origin refs/heads/master` confirmed that commit `55cc8783892979094780600629b1036db65b7f5f` is on GitHub.
 Add the first post using the README instructions when Len supplies it.
+
+## Render deployment
+
+Len requested deployment to Render on 2026-12-17.
+The existing site returned HTTP 200 for `/`, `/aqone/`, `/devguild/`, `/credentials/`, and `/sitemap.xml`, and HTTP 404 for `/blog/`.
+The initial CLI token had expired, and the saved workspace returned HTTP 404 after sign-in.
+`render login` succeeded on retry, and `render workspace set` selected My Workspace, which contains the portfolio static site linked to `master`.
+`render deploys create srv-daej950u01pc73enki70 --wait --confirm --output text` succeeded at 2026-12-17T12:16:30+08:00.
+`render deploys list srv-daej950u01pc73enki70 --output json` confirmed deploy `dep-dchm440u01pc73bhmp10` is live on commit `55cc8783892979094780600629b1036db65b7f5f`.
+`npm.cmd test` with `PREVIEW_URL=https://lenardangeloolajay.onrender.com` passed all 27 checks.
+`curl.exe --fail --silent --show-error https://lenardangeloolajay.onrender.com/blog/` returned the Blog page with “No posts yet.”
 
 ## Previous handoff
 

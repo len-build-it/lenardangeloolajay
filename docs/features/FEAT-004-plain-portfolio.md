@@ -1,9 +1,9 @@
 # FEAT-004 - Plain portfolio with evidence
 
 Created: 2026-12-17T11:32:05+08:00
-Updated: 2026-12-17T12:21:00+08:00
-Revision: 4
-Status: Len authorized the three-part homepage and navigation proposal on 2026-12-17 with “Go make the changes”.
+Updated: 2026-12-17T12:36:44+08:00
+Revision: 5
+Status: Len approved the revision 5 layout and motion draft on 2026-12-17 with “okay proceed in implementing it”.
 
 ## Scope
 
@@ -23,8 +23,8 @@ Use Len's existing pages and content for the site structure.
 
 ## Requirements
 
-- REQ-001. Use one centered column with centered text, a white background, dark text, system fonts, and underlined links.
-  On Home, use a wider column with left-aligned text and the responsive groups in REQ-007.
+- REQ-001. Use a centered content area with left-aligned text, a white background, dark text, system fonts, and underlined links.
+  Use the responsive groups in REQ-007 on Home and in REQ-009 on the other pages.
   Stack sections in normal page flow and allow the navigation to wrap.
   Remove decorative backgrounds, card effects, badges, and custom font loads.
   A reader can use every page at 320 px and 1440 px without horizontal scrolling or JavaScript.
@@ -97,3 +97,25 @@ Run the production build and test suite, inspect every page at phone and desktop
 Implement REQ-007 and REQ-008 and the Home exception to REQ-001 in one phase using the existing static pages and shared stylesheet.
 Update the shared navigation assertions, build the site, and run the full suite against production preview.
 Verify the shared navigation and horizontal fit at 320 px and 1440 px, capture Home at both widths, and record the evidence in the handoff before committing.
+
+## Revision 5 - Consistent page design and transitions
+
+- REQ-009. Extend the homepage's left-aligned typography, green links, thin dividers, and shared header to AqOne, ASU Developers' Guild, Credentials, and Blog.
+  Use the existing logo or seal beside each project introduction on wider screens and stack it on narrow screens.
+  Use responsive grids for the existing project photos and credential entries, and keep article text in a comfortable reading column.
+  Keep the Blog index compact while it has no posts.
+  Preserve existing copy, evidence links, addresses, headings, and navigation destinations.
+- REQ-010. Use a 160 ms opacity crossfade for internal page navigation in browsers that support native cross-document CSS view transitions.
+  Use short color transitions for interactive links while preserving immediate keyboard focus indicators.
+  Respect `prefers-reduced-motion` by disabling animation and link transitions in that mode.
+  Direct page loads and unsupported browsers display the page immediately through standard navigation.
+  Keep fragment destinations, scrolling, and browser history native.
+  Keep the site usable without JavaScript or new dependencies.
+
+### Revision 5 implementation plan
+
+Share the homepage's existing layout styles and add only the project, credential, and blog styles needed for the new layouts.
+Add the motion rules to the shared stylesheet and keep route and disclosure checks in place.
+Run the production build and existing suite against preview.
+Verify all five pages at 320 px and 1440 px, capture the changed pages, and check internal navigation, back navigation, keyboard focus, and reduced motion in the browser.
+Record the evidence and commit the reviewed phase.

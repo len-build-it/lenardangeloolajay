@@ -1,11 +1,30 @@
 # Current handoff - Plain portfolio with evidence (FEAT-004)
 
-Updated: 2026-12-17T12:24:40+08:00
+Updated: 2026-12-17T12:40:05+08:00
 
-## Current work - Homepage layout and navigation
+## Current work - Consistent page design and transitions
+
+Len approved the [FEAT-004 revision 5 layout and motion](docs/features/FEAT-004-plain-portfolio.md#revision-5---consistent-page-design-and-transitions) with “okay proceed in implementing it” on 2026-12-17.
+All pages now share the same header, typography, green links, and spacing.
+The project intros use their existing marks, and the galleries and credential entries use responsive grids.
+The shared stylesheet enables a 160 ms internal crossfade and a 120 ms link color transition when the browser reports no reduced-motion preference.
+
+- `npm.cmd run build` passed on 2026-12-17 with Vite 6.4.3.
+- `npm.cmd test` with `PREVIEW_URL=http://127.0.0.1:4192` passed all 27 checks against the built site.
+- Headless Edge verified all five pages at 320 px and 1440 px with no horizontal overflow and confirmed that the project intros, galleries, and credentials use the expected columns.
+- Headless Edge verified a 160 ms native fade in and out on internal navigation, a 160 ms transition on browser Back, no transition on direct page load, and no crossfade or link transition under emulated Reduce Motion.
+- Tab exposed the skip link with a solid focus outline and no header movement, and the Credentials training link scrolled directly to its native fragment target.
+- The first browser check exposed a header shift when the focused skip link blurred, and positioning the focused link above the layout fixed it on the first retry.
+- Captures cover AqOne at [320 px](docs/evidence/screenshots/rev5-aqone-320.png) and [1440 px](docs/evidence/screenshots/rev5-aqone-1440.png), Guild at [320 px](docs/evidence/screenshots/rev5-devguild-320.png) and [1440 px](docs/evidence/screenshots/rev5-devguild-1440.png), Credentials at [320 px](docs/evidence/screenshots/rev5-credentials-320.png) and [1440 px](docs/evidence/screenshots/rev5-credentials-1440.png), and Blog at [320 px](docs/evidence/screenshots/rev5-blog-320.png) and [1440 px](docs/evidence/screenshots/rev5-blog-1440.png).
+- Browser interaction was checked in headless Edge only.
+
+Checkpoint: `feat(portfolio): unify page layouts and add subtle navigation transitions`.
+Production remains on revision 4 pending authorization to push and deploy revision 5.
+
+## Previous release - Homepage layout and navigation
 
 Len approved the three-part homepage and navigation proposal with “Go make the changes” on 2026-12-17.
-[FEAT-004 revision 4](docs/features/FEAT-004-plain-portfolio.md) records that approved scope and its single implementation phase.
+[FEAT-004 revision 4 in Git](https://github.com/len-build-it/lenardangeloolajay/blob/d34947455c761531b6c261c6c2b0d0cb8854cd08/docs/features/FEAT-004-plain-portfolio.md) records that approved scope and its single implementation phase.
 Home places the portrait next to the bio on desktop, with direct contact links, two featured projects, and compact earlier-build entries.
 The shared navigation links to Work, Credentials, and Blog.
 
@@ -17,7 +36,12 @@ The shared navigation links to Work, Credentials, and Blog.
 - Homepage captures are available at [320 px](docs/evidence/screenshots/selected-work-home-320.png) and [1440 px](docs/evidence/screenshots/selected-work-home-1440.png).
 
 Checkpoint: `feat(portfolio): introduce portrait-led homepage and selected work`.
-Revision 4 awaits separate authorization to push and deploy, and production verification follows deployment.
+Len authorized deployment with “proceed to deployment” on 2026-12-17.
+`git push origin master` succeeded, and `git ls-remote origin refs/heads/master` confirmed commit `d34947455c761531b6c261c6c2b0d0cb8854cd08` on GitHub.
+Render did not queue an automatic deploy during the initial check, so `render deploys create srv-daej950u01pc73enki70 --wait --confirm --output text` triggered the release.
+Render confirmed deployment `dep-dchm9req1p3s73d2j7gg` is live on commit `d34947455c761531b6c261c6c2b0d0cb8854cd08` as of 2026-12-17T12:28:39+08:00.
+The public homepage returned the portrait, Selected work, and the three new navigation labels.
+`npm.cmd test` with `PREVIEW_URL=https://lenardangeloolajay.onrender.com` passed all 27 checks against production.
 
 ## Previous release - FEAT-004 revision 3
 

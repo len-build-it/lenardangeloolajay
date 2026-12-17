@@ -1,4 +1,28 @@
-# Current handoff: student chasing impact (FEAT-003)
+# Current handoff - Plain portfolio with evidence (FEAT-004)
+
+Updated: 2026-12-17T11:43:00+08:00
+
+Len approved revision 3 and authorized a commit and push to GitHub on 2026-12-17.
+See [FEAT-004 revision 3](docs/features/FEAT-004-plain-portfolio.md) for the scope, requirements, and single implementation phase.
+The centered layout, shortened project summaries, evidence links, and static blog index are implemented.
+The blog has no posts because Len has supplied none.
+
+## Verification
+
+- On 2026-12-17, the normal production build passed outside the sandbox after the sandbox blocked esbuild from reading an ancestor directory.
+- After the final copy edits, `npm.cmd run build -- --configLoader runner` passed and `npm.cmd test` passed 27 of 27 tests against the production preview on port 4189.
+- Headless Edge verified centered text and no horizontal overflow on all five pages at 320 px and 1440 px.
+- The first headless attempts selected an extension tab or captured a cropped window. The successful check selected the portfolio tab and used explicit viewport emulation.
+- The screenshots show the home page at [320 px](docs/evidence/screenshots/plain-home-320.png) and [1440 px](docs/evidence/screenshots/plain-home-1440.png).
+- Independent confirmation of team-reported milestones and a production deployment check are pending.
+
+Checkpoint: `feat(portfolio): simplify pages and add a static blog`.
+Confirm the checkpoint and push status in Git.
+Add the first post using the README instructions when Len supplies it.
+
+## Previous handoff
+
+### Student chasing impact (FEAT-003)
 
 Created: 2026-11-26T00:48:16+08:00
 Updated: 2026-11-26T09:18:30+08:00

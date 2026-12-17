@@ -1,7 +1,7 @@
 # Specification index
 
 Created: 2026-09-06T15:40:38+08:00
-Updated: 2026-11-26T00:48:16+08:00
+Updated: 2026-12-17T11:39:00+08:00
 
 | Category | ID | Current path | Revision | Status |
 | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ Updated: 2026-11-26T00:48:16+08:00
 | Plan | PLAN-003 | [Student chasing impact plan](plans/FEAT-003-implementation.md) | 1 | Executed 2026-11-26 |
 | Plan | PLAN-002 | [Flagship restructure plan](plans/FEAT-002-implementation.md) | 1 | Executed 2026-11-01 |
 | Plan | PLAN-001 | [Implementation plan](plans/FEAT-001-implementation.md) | 3 | Redesign complete; SEO locally verified, checkpoint prepared |
+| Feature | FEAT-004 | [Plain portfolio with evidence](features/FEAT-004-plain-portfolio.md) | 3 | Approved 2026-12-17 |
 
 Current handoff: [HANDOFF.md](../HANDOFF.md).
 The feature defines behavior; DESIGN.md supplies concrete visual decisions and VIS acceptance criteria; the plan defines execution.

@@ -70,7 +70,7 @@ test('Home page anchors used by the header exist', () => {
   }
 });
 
-test('Sitemap lists exactly the four page URLs', () => {
+test('Sitemap lists exactly the public page URLs', () => {
   const xml = fs.readFileSync(path.join(projectRoot, 'public/sitemap.xml'), 'utf-8');
   const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
   assert.deepEqual(locs, PAGES.map((p) => `${SITE}${p.route}`));

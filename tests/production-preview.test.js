@@ -19,7 +19,7 @@ test('Production SEO identifies Lenard and exposes consistent crawlable URLs', a
   assert.doesNotMatch(response.headers.get('x-robots-tag') || '', /noindex|none/i);
   assert.doesNotMatch(html, /<meta[^>]+content=["'][^"']*\b(?:noindex|none)\b/i);
   assert.ok(html.includes(`<link rel="canonical" href="${canonical}">`));
-  assert.match(html, /<title>Lenard Angelo Olajay \| Student chasing impact through software<\/title>/);
+  assert.match(html, /<title>Lenard Angelo Olajay \| Software engineering student<\/title>/);
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
   const data = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   const website = data['@graph'].find(item => item['@type'] === 'WebSite');
@@ -52,9 +52,10 @@ test('Production SEO identifies Lenard and exposes consistent crawlable URLs', a
 
 test('Production preview serves every page quickly with its key content', async () => {
   const expected = {
-    '/': ['Lenard Angelo Olajay', 'What I&#39;m working toward', 'Earlier builds'],
-    '/aqone/': ['AqOne', 'Gabay sa Bawat Alon, Konektado sa Bawat Layon', 'Recognition'],
-    '/devguild/': ['ASU Developers&#39; Guild', 'Learn. Build. Serve.', 'Recognitions'],
+    '/': ['Lenard Angelo Olajay', 'I lead software development for AqOne', 'Earlier builds'],
+    '/aqone/': ['AqOne', 'How the prototype is designed to work', 'Competition results'],
+    '/devguild/': ['ASU Developers&#39; Guild', 'I founded the Guild', 'Recognitions'],
+    '/blog/': ['<h1>Blog</h1>'],
     '/credentials/': ['Competitions and awards', 'Skills training', 'Events and webinars'],
   };
   for (const page of PAGES) {

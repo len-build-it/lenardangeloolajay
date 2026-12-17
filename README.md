@@ -3,7 +3,7 @@
 Static, multi-page portfolio documenting two flagship efforts: AqOne and the ASU Developers' Guild.
 
 - **Live:** https://lenardangeloolajay.onrender.com/
-- **Stack:** Semantic HTML, CSS, Vite (build only). No runtime JavaScript, no tracking, fonts self-hosted.
+- **Stack:** Semantic HTML, CSS, Vite (build only). No runtime JavaScript, no tracking, system fonts.
 - **Design:** Guild colorway with a neo-brutalist treatment; see `docs/product/DESIGN-002.md`.
 
 ---
@@ -35,7 +35,7 @@ PREVIEW_URL=http://127.0.0.1:4173 npm test   # tests (needs the preview running)
 │   ├── assets/images/          # Portrait, project images, certificate thumbnails (each <= 200 KB)
 │   ├── assets/images/guild/    # Guild seal and competition photos
 │   ├── robots.txt
-│   └── sitemap.xml             # Lists all four pages
+│   └── sitemap.xml             # Lists the public pages
 ├── tests/                      # Content integrity, server, and production preview tests
 └── docs/                       # Specifications, designs, plans, and evidence
 ```
@@ -54,6 +54,12 @@ Add a new `<li>` at the top of the page's `<ul class="updates">` with a `<time>`
 1. Put the certificate PDF in `public/assets/documents/` and a WebP thumbnail (<= 200 KB) in `public/assets/images/`.
 2. Copy an existing `<li class="box cred-card">` in `credentials/index.html` into the right category.
 3. Update that category's count in the `cat-nav` at the top of the page and the count in `tests/content-integrity.test.js`.
+
+### Adding a blog post
+
+Create `blog/<slug>/index.html` as a static page with the shared stylesheet and a link back to `/blog/`.
+Add the post's title and publication date to `blog/index.html`, newest first, and remove the empty-state text when the first post goes up.
+Register the post in the Vite inputs and sitemap so the production build serves it at its own URL.
 
 ### Adding a page
 Create `<name>/index.html` with the shared header, add it to `vite.config.js`, `public/sitemap.xml`, and `tests/pages.js`.
@@ -89,7 +95,7 @@ The preferred public homepage is https://lenardangeloolajay.onrender.com/.
 Initial HTML includes the full name, description, canonical URL, WebSite/ProfilePage/Person structured data, and Open Graph sharing metadata.
 The existing portrait is reused for link previews.
 Vite copies public/robots.txt and public/sitemap.xml into the production build.
-The sitemap lists the homepage only because section anchors are parts of the same page.
+The sitemap lists the public pages.
 
 After deploying the reviewed build to Render:
 

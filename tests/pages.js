@@ -10,9 +10,10 @@ export const PAGES = [
   { route: '/aqone/', file: 'aqone/index.html', name: 'AqOne' },
   { route: '/devguild/', file: 'devguild/index.html', name: 'Dev Guild' },
   { route: '/credentials/', file: 'credentials/index.html', name: 'Credentials' },
+  { route: '/blog/', file: 'blog/index.html', name: 'Blog' },
 ];
 
-export const NAV_LINKS = ['/', '/aqone/', '/devguild/', '/#builds', '/#how-i-build', '/credentials/', '/#contact'];
+export const NAV_LINKS = ['/', '/aqone/', '/devguild/', '/#builds', '/#how-i-build', '/credentials/', '/blog/', '/#contact'];
 
 export function readPage(page) {
   return fs.readFileSync(path.join(projectRoot, page.file), 'utf-8');

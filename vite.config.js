@@ -12,6 +12,7 @@ export default defineConfig({
         aqone: resolve(root, 'aqone/index.html'),
         devguild: resolve(root, 'devguild/index.html'),
         credentials: resolve(root, 'credentials/index.html'),
+        blog: resolve(root, 'blog/index.html'),
       },
     },
   },

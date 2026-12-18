@@ -55,7 +55,8 @@ test('Production preview serves every page quickly with its key content', async 
     '/': ['Lenard Angelo Olajay', 'I lead project development for AqOne', 'Earlier builds'],
     '/aqone/': ['AqOne', 'How the prototype is designed to work', 'Competition results'],
     '/devguild/': ['ASU Developers&#39; Guild', 'I founded the Guild', 'Recognitions'],
-    '/blog/': ['<h1>Blog</h1>'],
+    '/blog/': ['<h1>Blog</h1>', 'The Bar That Keeps Moving'],
+    '/blog/the-bar-that-keeps-moving/': ['The Bar That Keeps Moving', 'A win lasts about a day', 'Next: my first hackathon.'],
     '/credentials/': ['Competitions and awards', 'Skills training', 'Events and webinars'],
   };
   for (const page of PAGES) {

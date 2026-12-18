@@ -17,6 +17,7 @@ On the same branch, the AqOne page has a new "The app and the dashboard" section
 The AqOne Pilot goals cards no longer repeat a "Goal" label, the status stickers and goal cards are styled, and two redundant Credentials subtitles were removed, per Len on 2026-12-18.
 AqOne Competition results are now photo cards, using Len's Enactus and PSC XI photos from 2026-12-18; his DTI Moonshot pitch photo joined the On stage gallery.
 AqOne My role now says Len leads project development (pitch, software, outside connections) and leads the team at every competition, per Len on 2026-12-18; the homepage copy and its production-preview test phrase changed to "I lead project development for AqOne".
+Len's first blog post, "The Bar That Keeps Moving" (Looking Back on 2026, Part 1), is published at /blog/the-bar-that-keeps-moving/ with his text unchanged; the blog index lists it, and the page is in the sitemap, Vite inputs and test page list (29 checks pass).
 The Dev Guild hero now states that the university accredited the Guild on September 30, 2026, per Len on 2026-12-18.
 On the same branch, the Dev Guild page's The problem section now explains, in Len's words from 2026-12-18, that the Guild helps ASU - Kalibo CCS students build software beyond the classroom, fills coursework gaps, and prepares them for the IT job market.
 

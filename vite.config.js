@@ -13,6 +13,7 @@ export default defineConfig({
         devguild: resolve(root, 'devguild/index.html'),
         credentials: resolve(root, 'credentials/index.html'),
         blog: resolve(root, 'blog/index.html'),
+        blogBarThatKeepsMoving: resolve(root, 'blog/the-bar-that-keeps-moving/index.html'),
       },
     },
   },

@@ -11,6 +11,7 @@ export const PAGES = [
   { route: '/devguild/', file: 'devguild/index.html', name: 'Dev Guild' },
   { route: '/credentials/', file: 'credentials/index.html', name: 'Credentials' },
   { route: '/blog/', file: 'blog/index.html', name: 'Blog' },
+  { route: '/blog/the-bar-that-keeps-moving/', file: 'blog/the-bar-that-keeps-moving/index.html', name: 'Blog post: The Bar That Keeps Moving' },
 ];
 
 export const NAV_LINKS = ['/#builds', '/credentials/', '/blog/'];

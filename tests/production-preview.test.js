@@ -53,7 +53,7 @@ test('Production SEO identifies Lenard and exposes consistent crawlable URLs', a
 test('Production preview serves every page quickly with its key content', async () => {
   const expected = {
     '/': ['Lenard Angelo Olajay', 'I lead project development for AqOne', 'Earlier builds'],
-    '/aqone/': ['AqOne', 'How the prototype is designed to work', 'Competition results'],
+    '/aqone/': ['AqOne', 'How an SOS reaches shore', 'Competition results'],
     '/devguild/': ['ASU Developers&#39; Guild', 'I founded the Guild', 'Recognitions'],
     '/blog/': ['<h1>Blog</h1>', 'The Bar That Keeps Moving'],
     '/blog/the-bar-that-keeps-moving/': ['The Bar That Keeps Moving', 'A win lasts about a day', 'Next: my first hackathon.'],

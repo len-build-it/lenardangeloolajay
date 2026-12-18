@@ -43,7 +43,8 @@
           <span class="sticker sticker--prototype">Prototype</span>
           <p class="page-hero__eyebrow">Team Aquanons, New Washington, Aklan</p>
           <h1 id="aqone-title" class="display">AqOne</h1>
-          <p class="page-hero__summary">AqOne is a prototype for fishers in New Washington, Aklan. The team designed it to send distress alerts without cell service.</p>
+          <p class="page-hero__summary">An offline maritime safety system that lets fishers send an SOS beyond cellular coverage, and shows responders who needs help and where.</p>
+          <p class="page-hero__tagline" lang="fil">Gabay sa Bawat Alon, Konektado sa Bawat Layon.</p>
           <div class="actions">
             <a href="https://aqone-web.onrender.com/" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Visit the AqOne website<span class="sr-only"> (opens in new tab)</span></a>
             <a href="#where-it-stands" class="btn btn--light">Where it stands</a>
@@ -58,41 +59,121 @@
     <section class="wrap section" aria-labelledby="problem-title">
       <div class="section-head">
         <h2 id="problem-title" class="section-title">The problem</h2>
+        <p>The real problem begins when the signal disappears.</p>
       </div>
+      <dl class="impact-stats">
+        <div><dt>Maritime incidents nationwide, 2021 to 2025</dt><dd>1,016</dd></div>
+        <div><dt>Incidents in Western Visayas</dt><dd>116</dd></div>
+        <div><dt>Fishing families below the poverty line in 2023</dt><dd>353,000</dd></div>
+      </dl>
+      <p class="source-note">Sources: MARINA 2025 Statistical Report; Philippine Statistics Authority data cited in House Bill No. 7289.</p>
       <div class="prose">
-        <p>Cell service can drop at sea. Without service, fishers cannot use their phones to call for help.</p>
-        <p>We haven't found a public yearly count of sea incidents for Aklan.</p>
+        <p>Fishers lose cell service a short distance from shore. When weather turns or an engine fails out there, they have no way to call for help.</p>
+        <p>Without a location, rescuers search blind. A delayed report can turn an emergency into a tragedy, and every loss at sea costs a family its income too.</p>
       </div>
     </section>
 
-    <section class="ground-white" aria-labelledby="how-title">
-      <div class="wrap section">
-        <div class="section-head">
-          <h2 id="how-title" class="section-title">How the prototype is designed to work</h2>
+    <section class="wrap section" aria-labelledby="solution-title">
+      <div class="section-head">
+        <h2 id="solution-title" class="section-title">The solution</h2>
+      </div>
+      <div class="compare">
+        <div class="compare__col">
+          <h3>Today</h3>
+          <ol class="compare__flow" role="list">
+            <li>Emergency at sea</li>
+            <li>Delayed report</li>
+            <li>Little information for rescuers</li>
+          </ol>
         </div>
-        <ol class="steps">
-          <li class="box box--ink step">
-            <h3>A fisher sends an SOS</h3>
-            <p>The fisher sends an alert from a phone on the boat.</p>
-          </li>
-          <li class="box box--ink step">
-            <h3>The call reaches shore</h3>
-            <p>Responders at the local disaster office see who needs help and where.</p>
-          </li>
-          <li class="box box--ink step">
-            <h3>Help confirms it's coming</h3>
-            <p>The fisher sees a confirmation when responders receive the alert.</p>
-          </li>
-        </ol>
+        <div class="compare__col compare__col--aqone">
+          <h3>With AqOne</h3>
+          <ol class="compare__flow" role="list">
+            <li>Emergency at sea</li>
+            <li>SOS sent from the boat</li>
+            <li>Boat, situation and location on the dashboard</li>
+            <li>Responders act</li>
+          </ol>
+        </div>
       </div>
     </section>
 
     <section class="wrap section section--tight" aria-labelledby="aqone-app-title">
       <div class="section-head">
         <h2 id="aqone-app-title" class="section-title section-title--sm">The app and the dashboard</h2>
-        <p class="muted">Fishers use the AqOne app on their phones. Responders at the local disaster office follow alerts on the dashboard.</p>
       </div>
       <figure class="feature-shot"><img src="/assets/images/aqone/app-dashboard.webp" alt="The AqOne dashboard on a desktop monitor, showing a map of the sea near New Washington, beside two phones running the AqOne app with its SOS map and sea conditions" width="1200" height="1074" loading="lazy"><figcaption>AqOne app and the responder dashboard</figcaption></figure>
+    </section>
+
+    <section class="ground-white" aria-labelledby="how-title">
+      <div class="wrap section">
+        <div class="section-head">
+          <h2 id="how-title" class="section-title">How an SOS reaches shore</h2>
+        </div>
+        <ol class="steps steps--numbered">
+          <li class="step">
+            <h3>The fisher taps SOS</h3>
+            <p>The AqOne app works with no cell signal.</p>
+          </li>
+          <li class="step">
+            <h3>The phone hands the SOS to the boat pod</h3>
+            <p>A small waterproof pod on the boat takes the alert from the phone.</p>
+          </li>
+          <li class="step">
+            <h3>The pod sends it toward shore</h3>
+            <p>Long-range radio carries the alert, through relay buoys when the boat is far out.</p>
+          </li>
+          <li class="step">
+            <h3>The SOS reaches the MDRRMO dashboard</h3>
+            <p>A shore station passes the alert to the responders' dashboard with the boat's last known location.</p>
+          </li>
+          <li class="step">
+            <h3>A dispatcher responds</h3>
+            <p>The dispatcher acknowledges the alert, the fisher sees the confirmation, and the rescue is coordinated.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="four-ways-title">
+      <div class="section-head">
+        <h2 id="four-ways-title" class="section-title">Four ways AqOne protects a fisher</h2>
+      </div>
+      <figure class="feature-shot feature-shot--wide"><img src="/assets/images/aqone/four-ways.webp" alt="Four ways AqOne protects a fisher. Before: know which waters are dangerous today. Warn: tell him to come home. Watch: watch him closer if he stays. Find: search where he drifted." width="1600" height="758" loading="lazy"></figure>
+    </section>
+
+    <section class="wrap section" aria-labelledby="why-title">
+      <div class="section-head">
+        <h2 id="why-title" class="section-title">What sets AqOne apart</h2>
+      </div>
+      <ul class="feature-list" role="list">
+        <li>Works beyond cellular signal</li>
+        <li>Two-way workflow between the fisher and the MDRRMO</li>
+        <li>"Return now" early warning</li>
+        <li>Overdue-vessel detection</li>
+        <li>Drift analysis and prediction</li>
+        <li>Distress reporting and vessel tracking</li>
+      </ul>
+    </section>
+
+    <section class="wrap section section--tight" aria-labelledby="model-title">
+      <div class="section-head">
+        <h2 id="model-title" class="section-title">Business model</h2>
+      </div>
+      <div class="grid-cards">
+        <div class="box--pad">
+          <h3>Free for fishers</h3>
+          <p>Fishers, the people AqOne protects, pay nothing to use it.</p>
+        </div>
+        <div class="box--pad">
+          <h3>Funded by local government</h3>
+          <p>Coastal LGUs fund and deploy the network, the pods and the dashboard.</p>
+        </div>
+        <div class="box--pad">
+          <h3>Room to grow</h3>
+          <p>The same system can extend from fishing communities to commercial maritime transport.</p>
+        </div>
+      </div>
     </section>
 
     <section id="where-it-stands" class="wrap section" aria-labelledby="ladder-title">
@@ -143,6 +224,27 @@
           </div>
         </li>
       </ol>
+      <div class="built-prove">
+        <div class="built-prove__col built-prove__col--built">
+          <h3>Built</h3>
+          <ul role="list">
+            <li>SOS workflow</li>
+            <li>Boat pod design</li>
+            <li>Boat-to-shore communication path</li>
+            <li>Responder dashboard</li>
+            <li>184 automated tests passed</li>
+          </ul>
+        </div>
+        <div class="built-prove__col">
+          <h3>To prove in the pilot</h3>
+          <ul role="list">
+            <li>Real range at sea</li>
+            <li>Boat-to-shore reliability</li>
+            <li>Relay performance</li>
+            <li>End-to-end SOS delivery</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <section class="ground-white" aria-labelledby="know-works-title">

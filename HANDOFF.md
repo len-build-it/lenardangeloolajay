@@ -2,6 +2,15 @@
 
 Updated: 2026-12-17T12:40:05+08:00
 
+## Current work - AqOne page from the pitch deck
+
+Updated: 2026-12-18T13:20:00+08:00
+
+Len said on 2026-12-18 that the AqOne page undersold AqOne and shared the regional DTI pitch deck slides (local folder public/assets/images/aqone, not committed).
+The page now has a sharper hero summary and tagline, sourced impact statistics (MARINA 2025, PSA via House Bill 7289), a Today vs With AqOne comparison, a five-step SOS flow, the Four ways slide, differentiators, the business model, and Built vs To prove in the pilot.
+Revenue figures, the funding request and the component sheets were left out: the sheets name radio parts that REQ-010 keeps off the page before the patent filing, and the financials need Len's decision.
+`npm run build` and 29 of 29 tests pass; the forbidden-terms check passes.
+
 ## Maintenance - npm audit fix
 
 Updated: 2026-12-18T12:30:00+08:00

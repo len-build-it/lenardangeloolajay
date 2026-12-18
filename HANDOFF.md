@@ -16,6 +16,7 @@ CSS-only motion moves a dot along the flow line while each icon lifts as the dot
 On the same branch, the AqOne page has a new "The app and the dashboard" section and a 12-photo On stage gallery, using images from Len's Aquanons_WEB project folder (re-encoded to WebP under 200 KB); the homepage AqOne highlights use the same new photos.
 The AqOne Pilot goals cards no longer repeat a "Goal" label, the status stickers and goal cards are styled, and two redundant Credentials subtitles were removed, per Len on 2026-12-18.
 AqOne Competition results are now photo cards, using Len's Enactus and PSC XI photos from 2026-12-18; his DTI Moonshot pitch photo joined the On stage gallery.
+AqOne My role now says Len leads project development (pitch, software, outside connections) and leads the team at every competition, per Len on 2026-12-18; the homepage copy and its production-preview test phrase changed to "I lead project development for AqOne".
 The Dev Guild hero now states that the university accredited the Guild on September 30, 2026, per Len on 2026-12-18.
 On the same branch, the Dev Guild page's The problem section now explains, in Len's words from 2026-12-18, that the Guild helps ASU - Kalibo CCS students build software beyond the classroom, fills coursework gaps, and prepares them for the IT job market.
 

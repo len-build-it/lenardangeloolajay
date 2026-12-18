@@ -14,6 +14,7 @@ Motion stays CSS-only: a page crossfade, a hero rise-in, hover lifts on photos, 
 All motion is off under Reduce Motion.
 The Dev Guild page has a new Videos section with Len's promo video and booth video from his local `public/assets/vids` folder, re-encoded to 720p H.264 with fast start (12 MB and 10 MB) and loaded only on play.
 Headless Chrome played both videos on the built site.
+The Guild member count changed from 33 to 45 to match Len's member sheet "DevGuild Members & Officers" on 2026-12-18; the sheet also confirms 9 officers.
 
 - `npm run build` passed with Vite 6.4.3 on 2026-12-18.
 - `npm test` with `PREVIEW_URL=http://127.0.0.1:4192` passed all 27 checks against the built site.

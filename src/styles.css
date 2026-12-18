@@ -509,6 +509,110 @@ body:not(.home) main > section + section, .site-footer {
   box-shadow: var(--shadow);
 }
 
+/* Status stickers */
+
+.sticker {
+  display: inline-block;
+  padding: 0.0625rem 0.625rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.6;
+  white-space: nowrap;
+  color: var(--muted);
+  background: var(--surface);
+}
+
+.sticker--done {
+  color: var(--accent);
+  background: #e3f0e9;
+}
+
+.sticker--now {
+  color: #fff;
+  background: var(--accent);
+}
+
+.sticker--next {
+  color: #7a4a00;
+  background: #fbefd9;
+}
+
+.status-ladder__row {
+  align-items: center;
+}
+
+/* Competition result cards */
+
+.result-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+main li.result-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.result-card__img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.result-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  padding: 1rem 1.125rem 1.125rem;
+}
+
+.result-card__body time {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.result-card__award {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+/* Goal cards */
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+.grid-cards .box--pad {
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.grid-cards h3 {
+  margin-block: 0 0.375rem;
+}
+
+.grid-cards p {
+  margin: 0;
+  color: var(--muted);
+}
+
 /* Executive council */
 
 .officers {

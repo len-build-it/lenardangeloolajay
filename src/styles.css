@@ -451,9 +451,17 @@ body:not(.home) main > section + section, .site-footer {
 
 /* Highlights strip */
 
+.highlight-group + .highlight-group {
+  margin-block-start: 2.5rem;
+}
+
+.highlight-group h3 {
+  margin-block: 0 0.375rem;
+}
+
 .section-lede {
   max-width: 60ch;
-  margin-block: -0.25rem 1.25rem;
+  margin-block: 0 1.25rem;
   color: var(--muted);
 }
 

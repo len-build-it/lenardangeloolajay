@@ -476,6 +476,27 @@ body:not(.home) main > section + section, .site-footer {
   box-shadow: var(--shadow);
 }
 
+/* Videos */
+
+.videos {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.videos figure {
+  margin: 0;
+}
+
+.video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
 .more-link {
   margin-block: 0.5rem 0;
 }
@@ -513,7 +534,7 @@ body:not(.home) main > section + section, .site-footer {
     grid-template-columns: minmax(0, 1fr) auto;
   }
 
-  .selected-work {
+  .selected-work, .videos {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 

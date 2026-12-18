@@ -669,6 +669,22 @@ main .post-list li {
   margin-block: 0 1.125rem;
 }
 
+.post__figure {
+  margin: 2rem 0;
+}
+
+.post__figure img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.post__figure figcaption {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
 .post__next {
   font-style: italic;
   color: var(--muted);

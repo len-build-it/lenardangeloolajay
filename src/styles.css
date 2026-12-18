@@ -357,6 +357,25 @@ th, td {
   border-radius: var(--radius-sm);
 }
 
+.photo--cover {
+  object-fit: cover;
+}
+
+.feature-shot {
+  margin: 0;
+}
+
+.feature-shot img {
+  display: block;
+  width: 100%;
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.feature-shot figcaption {
+  text-align: center;
+}
+
 figcaption, .cred-card__body {
   margin-block-start: 0.625rem;
 }

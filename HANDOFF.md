@@ -13,6 +13,8 @@ CSS-only motion moves a dot along the flow line while each icon lifts as the dot
 - `npm run build` passed and `npm test` with `PREVIEW_URL=http://127.0.0.1:4192` passed all 27 checks on 2026-12-18.
 - Headless Chrome captured the animation at 1440 px and 390 px with no horizontal overflow.
 
+On the same branch, the Dev Guild page's The problem section now explains, in Len's words from 2026-12-18, that the Guild helps ASU - Kalibo CCS students build software beyond the classroom, fills coursework gaps, and prepares them for the IT job market.
+
 ## Previous work - Sleek and smooth polish (FEAT-004 revision 6)
 
 Revision 6 went live on 2026-12-18 at commit dbb89e8 after Len wrote "commit and push it live".

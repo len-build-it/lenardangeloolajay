@@ -2,7 +2,20 @@
 
 Updated: 2026-12-17T12:40:05+08:00
 
-## Current work - Sleek and smooth polish (FEAT-004 revision 6)
+## Current work - How I build process (FEAT-004 revision 7)
+
+Updated: 2026-12-18T11:30:00+08:00
+
+Len asked on 2026-12-18 to expand How I build to follow his GitHub profile README and to add moving icons.
+The section now shows a five-step flow (Real problem, Prototype with AI, Review, Test, Ship) with inline SVG icons, followed by the README text and the existing offline-first line.
+CSS-only motion moves a dot along the flow line while each icon lifts as the dot reaches it; the flow stacks vertically under 42rem, and all motion is off under Reduce Motion.
+
+- `npm run build` passed and `npm test` with `PREVIEW_URL=http://127.0.0.1:4192` passed all 27 checks on 2026-12-18.
+- Headless Chrome captured the animation at 1440 px and 390 px with no horizontal overflow.
+
+## Previous work - Sleek and smooth polish (FEAT-004 revision 6)
+
+Revision 6 went live on 2026-12-18 at commit dbb89e8 after Len wrote "commit and push it live".
 
 Updated: 2026-12-18T11:05:00+08:00
 

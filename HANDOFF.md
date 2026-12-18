@@ -7,7 +7,7 @@ Updated: 2026-12-17T12:40:05+08:00
 Updated: 2026-12-18T11:05:00+08:00
 
 Len asked on 2026-12-18 for more pictures in Selected work and Earlier builds, a new portrait, and a sleeker, smoother feel across the site.
-Home now shows the AqOne and Guild banners on the Selected work cards, square thumbnails for the earlier builds, and a Highlights photo grid that links to the Guild gallery.
+Home now shows the AqOne and Guild banners on the Selected work cards, square thumbnails for the earlier builds, and an ASU Developers' Guild highlights grid that says the awards belong to Guild member teams and links to the Guild gallery.
 The new portrait is `public/assets/images/portrait.webp`, and `idpic.jpg` was regenerated from the same photo for link previews.
 The shared stylesheet now uses the bundled Outfit font, a frosted sticky header, pill contact buttons, softer cards and shadows, and left-aligned table headers.
 Motion stays CSS-only: a page crossfade, a hero rise-in, hover lifts on photos, and scroll reveals where the browser supports `animation-timeline: view()`.

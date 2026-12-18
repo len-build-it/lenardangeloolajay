@@ -451,6 +451,12 @@ body:not(.home) main > section + section, .site-footer {
 
 /* Highlights strip */
 
+.section-lede {
+  max-width: 60ch;
+  margin-block: -0.25rem 1.25rem;
+  color: var(--muted);
+}
+
 .highlights {
   display: grid;
   grid-auto-flow: column;

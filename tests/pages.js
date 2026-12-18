@@ -12,6 +12,7 @@ export const PAGES = [
   { route: '/credentials/', file: 'credentials/index.html', name: 'Credentials' },
   { route: '/blog/', file: 'blog/index.html', name: 'Blog' },
   { route: '/blog/the-bar-that-keeps-moving/', file: 'blog/the-bar-that-keeps-moving/index.html', name: 'Blog post: The Bar That Keeps Moving' },
+  { route: '/blog/my-first-hackathon/', file: 'blog/my-first-hackathon/index.html', name: 'Blog post: My First Hackathon' },
 ];
 
 export const NAV_LINKS = ['/#builds', '/credentials/', '/blog/'];

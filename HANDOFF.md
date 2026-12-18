@@ -417,3 +417,12 @@ Observed through git log:
 - Physical device testing on real hardware is handled by Len; browser emulation measurements establish the verified local behavior.
 - Historical preview addresses below refer to the September 6 session; the SEO production preview is http://127.0.0.1:4189/.
 - In accordance with safety policies, changes have not been pushed to remote and no unrequested deployment was executed.
+
+## Current work - Blog post "My First Hackathon"
+
+Branch `feat/blog-first-hackathon` adds Part 2 of "Looking Back on 2026" at /blog/my-first-hackathon/.
+Len's text is verbatim.
+Two images: tabang-product.webp (product slide, header bar cropped) and tabang-finalist.webp (KomsaiHack finalist card).
+Part 1's "Next" line now links to Part 2 (same words).
+Sitemap, tests/pages.js, production-preview phrases and vite.config.js are updated; 31 of 31 tests pass.
+Not live until Len approves.

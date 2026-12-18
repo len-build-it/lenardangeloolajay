@@ -14,6 +14,7 @@ export default defineConfig({
         credentials: resolve(root, 'credentials/index.html'),
         blog: resolve(root, 'blog/index.html'),
         blogBarThatKeepsMoving: resolve(root, 'blog/the-bar-that-keeps-moving/index.html'),
+        blogMyFirstHackathon: resolve(root, 'blog/my-first-hackathon/index.html'),
       },
     },
   },

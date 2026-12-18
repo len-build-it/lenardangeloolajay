@@ -2,7 +2,24 @@
 
 Updated: 2026-12-17T12:40:05+08:00
 
-## Current work - Consistent page design and transitions
+## Current work - Sleek and smooth polish (FEAT-004 revision 6)
+
+Updated: 2026-12-18T11:05:00+08:00
+
+Len asked on 2026-12-18 for more pictures in Selected work and Earlier builds, a new portrait, and a sleeker, smoother feel across the site.
+Home now shows cover photos on both Selected work cards, square thumbnails for the earlier builds, and a Highlights photo grid that links to the Guild gallery.
+The new portrait is `public/assets/images/portrait.webp`, and `idpic.jpg` was regenerated from the same photo for link previews.
+The shared stylesheet now uses the bundled Outfit font, a frosted sticky header, pill contact buttons, softer cards and shadows, and left-aligned table headers.
+Motion stays CSS-only: a page crossfade, a hero rise-in, hover lifts on photos, and scroll reveals where the browser supports `animation-timeline: view()`.
+All motion is off under Reduce Motion.
+
+- `npm run build` passed with Vite 6.4.3 on 2026-12-18.
+- `npm test` with `PREVIEW_URL=http://127.0.0.1:4192` passed all 27 checks against the built site.
+- Headless Chrome (Playwright) captured all five pages at 390 px and 1440 px with no horizontal overflow and no console errors.
+- Captures cover Home at [390 px](docs/evidence/screenshots/rev6-home-390.png) and [1440 px](docs/evidence/screenshots/rev6-home-1440.png).
+- Production deploy is pending Len's go-ahead.
+
+## Previous work - Consistent page design and transitions
 
 Len approved the [FEAT-004 revision 5 layout and motion](docs/features/FEAT-004-plain-portfolio.md#revision-5---consistent-page-design-and-transitions) with “okay proceed in implementing it” on 2026-12-17.
 All pages now share the same header, typography, green links, and spacing.

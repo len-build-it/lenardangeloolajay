@@ -2,6 +2,14 @@
 
 Updated: 2026-12-17T12:40:05+08:00
 
+## Maintenance - npm audit fix
+
+Updated: 2026-12-18T12:30:00+08:00
+
+Render's build log on 2026-12-18 reported 2 npm audit vulnerabilities (vite 6.4.3 critical, source-map-js high).
+`npm audit fix` updated the lockfile to vite 6.4.6 and a patched source-map-js, with no package.json change; `npm audit` now reports 0 vulnerabilities.
+`npm run build` and all 29 tests against the preview pass.
+
 ## Current work - How I build process (FEAT-004 revision 7)
 
 Updated: 2026-12-18T11:30:00+08:00

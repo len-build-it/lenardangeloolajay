@@ -423,7 +423,7 @@ body:not(.home) main > section + section, .site-footer {
 .card-media img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
 }
 

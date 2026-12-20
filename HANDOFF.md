@@ -2,6 +2,14 @@
 
 Updated: 2026-12-17T12:40:05+08:00
 
+## Maintenance - Project Showcase link removed
+
+Updated: 2026-12-20T09:05:00+08:00
+
+Len asked on 2026-12-20 to remove the Project Showcase link (https://lenshowcasesite.onrender.com/) from the Home contact links above the footer.
+It was the only place the link appeared; no other page had it.
+`npm run build` passed and `npm test` with `PREVIEW_URL=http://localhost:4173` passed all 31 checks.
+
 ## Current work - AqOne page from the pitch deck
 
 Updated: 2026-12-18T13:20:00+08:00

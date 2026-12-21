@@ -2,6 +2,15 @@
 
 Updated: 2026-12-17T12:40:05+08:00
 
+## Maintenance - Guild accreditation certificate
+
+Updated: 2026-12-21T13:40:00+08:00
+
+Len asked on 2026-12-21 to add the Certificate of Recognition for the Guild to the Dev Guild page.
+The scanned PDF was converted to `public/assets/images/guild/accreditation-certificate.webp` (849 x 1200, 40 KB) and shown in a new Accreditation section after My role.
+The Where it stands line now says Aklan State University accredited the Guild for AY 2026-2027, as the certificate states, instead of "reports accreditation under the College of Computer Studies".
+`npm run build` passed and `npm test` with `PREVIEW_URL=http://localhost:4173` passed all 31 checks; headless Chrome showed the section at 1440 px and 390 px.
+
 ## Maintenance - Project Showcase link removed
 
 Updated: 2026-12-20T09:05:00+08:00

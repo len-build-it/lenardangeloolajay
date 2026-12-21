@@ -858,6 +858,12 @@ main .four-ways li {
   border-radius: var(--radius);
 }
 
+.feature-shot--doc img {
+  max-width: 30rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
 .feature-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));

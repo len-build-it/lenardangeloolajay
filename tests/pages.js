@@ -13,6 +13,7 @@ export const PAGES = [
   { route: '/blog/', file: 'blog/index.html', name: 'Blog' },
   { route: '/blog/the-bar-that-keeps-moving/', file: 'blog/the-bar-that-keeps-moving/index.html', name: 'Blog post: The Bar That Keeps Moving' },
   { route: '/blog/my-first-hackathon/', file: 'blog/my-first-hackathon/index.html', name: 'Blog post: My First Hackathon' },
+  { route: '/blog/when-i-learned-code-isnt-enough/', file: 'blog/when-i-learned-code-isnt-enough/index.html', name: 'Blog post: When I Learned Code Isn\'t Enough' },
 ];
 
 export const NAV_LINKS = ['/#builds', '/credentials/', '/blog/'];

@@ -55,8 +55,9 @@ test('Production preview serves every page quickly with its key content', async 
     '/': ['Lenard Angelo Olajay', 'I lead project development for AqOne', 'Earlier builds'],
     '/aqone/': ['AqOne', 'How an SOS reaches shore', 'Competition results'],
     '/devguild/': ['ASU Developers&#39; Guild', 'I founded the Guild', 'Recognitions'],
-    '/blog/': ['<h1>Blog</h1>', 'The Bar That Keeps Moving', 'My First Hackathon'],
+    '/blog/': ['<h1>Blog</h1>', 'The Bar That Keeps Moving', 'My First Hackathon', 'When I Learned Code Isn&#39;t Enough'],
     '/blog/the-bar-that-keeps-moving/': ['The Bar That Keeps Moving', 'A win lasts about a day', 'Next: my first hackathon.'],
+    '/blog/when-i-learned-code-isnt-enough/': ['When I Learned Code Isn&#39;t Enough', 'The question I hadn&#39;t asked', 'GasUp365'],
     '/blog/my-first-hackathon/': ['My First Hackathon', 'Mostly watching', 'placed Top 6'],
     '/credentials/': ['Competitions and awards', 'Skills training', 'Events and webinars'],
   };

@@ -22,7 +22,7 @@ AqOne is at prototype stage and is fundraising through competitions, targeting D
 Do not publish teammates' or Guild members' names yet.
 Group photos already public on the team or Guild Facebook pages may be used; members are aware of that practice.
 A site header with section or page navigation lets different readers jump to what they need.
-The Developers' Guild has no website yet; link its official Facebook page instead.
+On 2026-12-23 Len chose to link the Guild website (https://devguild-asu.github.io/DevGuild-Website/) from the Guild page; the official Facebook page stays linked.
 Photos, demo videos, and pitch decks exist and will be supplied by Len.
 Remove every link to the AqOne source repository from the site (Len, 2026-11-01).
 The Guild adviser may be named on the Guild page.
@@ -91,7 +91,7 @@ No page links to the AqOne source repository.
 ## Developers' Guild page (`/devguild/`)
 
 Sections, in order:
-1. Hero: official name "ASU Developers' Guild", one-line mission, link to the official Facebook page.
+1. Hero: official name "ASU Developers' Guild", one-line mission, links to the Guild website and the official Facebook page.
 2. Why it exists: Western Visayas needs more tech startups; founding members' competition results showed Aklan students can compete.
 3. What it is now: officially accredited under the College of Computer Studies, 33 members, 9 student officers, faculty adviser, motto "Learn. Build. Serve.", tagline "Spearheading tech start-ups in Aklan."
 4. Teams and results: the 15 recognitions across 7 teams from the source record, with member projects described by team and project name only.

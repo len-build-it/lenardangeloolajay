@@ -2,6 +2,15 @@
 
 Updated: 2026-12-17T12:40:05+08:00
 
+## Maintenance - Guild website link
+
+Updated: 2026-12-23T22:49:51+08:00
+
+Len asked on 2026-12-23 to link the Guild website (https://devguild-asu.github.io/DevGuild-Website/) from the portfolio.
+It is now the first link in the Dev Guild page hero, before the Facebook and recognitions links, in the same way that the AqOne page links its website.
+`npm run build` passed and `npm test` with `PREVIEW_URL=http://localhost:4173` passed all 33 checks; headless Chrome showed no horizontal overflow at 320, 390, 768 and 1440 px.
+Next action: push and deploy after Len approves.
+
 ## Maintenance - Guild accreditation certificate
 
 Updated: 2026-12-21T13:40:00+08:00
